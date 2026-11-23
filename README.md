@@ -11,7 +11,7 @@ Pour les mappemondes plein écran et le **patch de l'éditeur de scénarios** (n
 
 ## Téléchargement
 
-`Zeus-EXE-French-Patch-1.1.zip` sur la page **[Releases](../../releases)** : le programme, sa notice et le code source.
+`Zeus-EXE-French-Patch-1.2.zip` sur la page **[Releases](../../releases)** : le programme, sa notice et le code source.
 
 > Windows peut afficher « Windows a protégé votre ordinateur » au premier lancement (programme récent, non signé) : **Informations complémentaires**, puis **Exécuter quand même**.
 
