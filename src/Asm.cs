@@ -19,7 +19,9 @@ class Asm
     public void Jcc(byte op, string l) { b.Add(op); fix.Add(Tuple.Create(b.Count, l, 1)); b.Add(0); }
     public void Call(string l) { b.Add(0xE8); fix.Add(Tuple.Create(b.Count, l, 4)); Dd(0); }
     public void DdLabel(string l) { fix.Add(Tuple.Create(b.Count, l, 0)); Dd(0); }
-    public void JmpAbs(uint to) { b.Add(0xE9); int p = b.Count; Dd(0); byte[] r = BitConverter.GetBytes((int)(to - (org + (uint)p + 4))); for (int i = 0; i < 4; i++) b[p + i] = r[i]; }
+    public void JmpAbs(uint to) { Rel32(0xE9, to); }
+    public void CallAbs(uint to) { Rel32(0xE8, to); }
+    void Rel32(byte op, uint to) { b.Add(op); int p = b.Count; Dd(0); byte[] r = BitConverter.GetBytes((int)(to - (org + (uint)p + 4))); for (int i = 0; i < 4; i++) b[p + i] = r[i]; }
 
     public byte[] Build()
     {

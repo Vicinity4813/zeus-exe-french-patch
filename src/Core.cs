@@ -63,6 +63,9 @@ public static class Core
         Survey sv = Survey.Of(sites, exe);
         if (ReglePolices.Skipped != null)
             Log(string.Format(L.T("  Règle des polices et fenêtres élargies sautées : « {0} » déjà modifié par un autre patch.", "  Font rule and widened windows skipped: \"{0}\" already changed by another patch."), ReglePolices.Skipped), LogKind.Warn);
+        if (ReglePolices.Legacy)
+            Log(L.T("  Cet exe a été patché par la version 1.1 (crochets des textes à l'entrée des fonctions) : il fonctionne, mais certains outils (Pericles, par exemple) ne le reconnaissent pas. Pour passer au nouveau format : « Remettre l'exe d'origine », puis patcher à nouveau.",
+                    "  This exe was patched by version 1.1 (text hooks at the start of the functions): it works, but some tools (Pericles, for example) do not recognise it. To switch to the new format: \"Restore the original exe\", then patch again."), LogKind.Info);
         if (sv.Patched == 0 && !FrenchPatch.LooksEnglishTable(exe, FrTable.Bytes)) { Log(L.T("Table des caractères inattendue dans cet exe.", "Unexpected character table in this exe."), LogKind.Error); return false; }
         foreach (Site x in sv.Unexpected)
             Log(string.Format(L.T("  {0} : déjà modifié par un autre patch ({1})", "  {0}: already changed by another patch ({1})"), x.Name, x.Required ? L.T("bloquant", "blocking") : L.T("sauté", "skipped")), x.Required ? LogKind.Error : LogKind.Warn);

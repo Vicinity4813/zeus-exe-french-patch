@@ -23,6 +23,8 @@ Pour les mappemondes plein écran et le **patch de l'éditeur de scénarios** (n
 
 **Remettre l'exe d'origine** remet la copie `.bak` ; **Remettre les fichiers anglais** retire les fichiers français et remet le dossier `Sauvegarde anglais`. Les exe widescreen de JackFuste, de 1280×720 à 3440×1440, ont les mêmes octets aux endroits modifiés. Non reconnus : versions russes et exe du CD d'origine protégés (SecuROM).
 
+Les crochets du patch FR sur `text_draw` et `text_draw_wrapped` sont posés plus loin dans chaque fonction : leurs premiers octets restent ceux de l'exe d'origine, ce qui permet à d'autres outils de les reconnaître. Un exe patché par la 1.1 (crochets à l'entrée de `text_draw_wrapped`) reste valable et n'est pas réécrit ; pour passer au nouveau format, **Remettre l'exe d'origine** puis patcher à nouveau.
+
 ## Ce que copie l'import
 
 Le patch corrige l'exe ; les textes, polices et voix françaises viennent de **votre propre jeu français officiel** (CD ou installation). L'import copie les fichiers ci-dessous, aux mêmes emplacements. Vos scénarios ajoutés ne sont pas copiés. Sans le bouton, vous pouvez aussi les copier à la main :
