@@ -4,7 +4,7 @@
 
 Met en français un jeu anglais, en deux étapes indépendantes :
 
-- **Le patch de l'exe** rend un **`Zeus.exe` anglais** (2.1.4.0 : GOG, Steam et toutes ses versions widescreen, quelle que soit la résolution) capable d'afficher correctement les textes français : accents, hauteur des lignes, polices choisies comme dans l'édition française (titres, boutons, messages), boutons élargis, position des textes du menu, fenêtres Finances, Culture, réception des messages et didacticiels élargies, comme l'édition française. Seul le `Zeus.exe` choisi est modifié : une copie `Zeus.exe.bak` de l'original est faite d'abord, et un bouton la remet en place.
+- **Le patch de l'exe** rend un **`Zeus.exe` anglais** (2.1.4.0 : GOG, Steam et toutes ses versions widescreen, quelle que soit la résolution) capable d'afficher correctement les textes français : accents, hauteur des lignes, polices choisies comme dans l'édition française (titres, boutons, messages), boutons élargis, position des textes du menu, fenêtres élargies comme dans l'édition française (Finances, Culture, liste et réception des messages, didacticiels, fenêtres des bâtiments) ainsi que la fenêtre des objectifs ; la liste des messages est encore un peu plus large, pour les titres longs, et la date de la courbe de population ne dépasse plus du cadre. Seul le `Zeus.exe` choisi est modifié : une copie `Zeus.exe.bak` de l'original est faite d'abord, et un bouton la remet en place.
 - **L'import** copie dans le dossier du jeu les textes, polices, voix, campagnes et tutoriels de **votre propre jeu français officiel**. Celui-ci n'est que lu. Les fichiers anglais remplacés et les campagnes anglaises sont déplacés dans un dossier `Sauvegarde anglais`, et un bouton les remet en place.
 
 Pour les mappemondes plein écran et le **patch de l'éditeur de scénarios** (n'importe quelle résolution, n'importe quelle mappemonde, exe anglais ou français), voir **[World Map Converter (Zeus - World Maps Tools)](https://github.com/Vicinity4813/zeus-world-maps-tools)**.
@@ -23,7 +23,7 @@ Pour les mappemondes plein écran et le **patch de l'éditeur de scénarios** (n
 
 **Remettre l'exe d'origine** remet la copie `.bak` ; **Remettre les fichiers anglais** retire les fichiers français et remet le dossier `Sauvegarde anglais`. Les exe widescreen de JackFuste, de 1280×720 à 3440×1440, ont les mêmes octets aux endroits modifiés. Non reconnus : versions russes et exe du CD d'origine protégés (SecuROM).
 
-Les crochets du patch FR sur `text_draw` et `text_draw_wrapped` sont posés plus loin dans chaque fonction : leurs premiers octets restent ceux de l'exe d'origine, ce qui permet à d'autres outils de les reconnaître. Un exe patché par la 1.1 (crochets à l'entrée de `text_draw_wrapped`) reste valable et n'est pas réécrit ; pour passer au nouveau format, **Remettre l'exe d'origine** puis patcher à nouveau.
+Les crochets du patch FR sur `text_draw` et `text_draw_wrapped` sont posés plus loin dans chaque fonction : leurs premiers octets restent ceux de l'exe d'origine, ce qui permet à d'autres outils de les reconnaître. Un exe patché par la 1.1 (crochets à l'entrée de `text_draw_wrapped`) se repatche directement et reçoit les nouvelles fenêtres, mais ses crochets restent à l'ancienne place ; pour passer au nouveau format, **Remettre l'exe d'origine** puis patcher à nouveau.
 
 ## Ce que copie l'import
 

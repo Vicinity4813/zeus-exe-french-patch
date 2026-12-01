@@ -6,16 +6,20 @@ PATCH FR : met en français un Zeus.exe anglais
    (exe de JackFuste, Resolution Customiser...), quelle que soit la résolution.
    Corrige ce que l'exe anglais affiche mal avec les textes français : accents,
    hauteur des lignes, boutons trop étroits, textes du menu mal placés, polices
-   différentes de l'édition française, fenêtres Finances, Culture, réception des
-   messages et didacticiels trop étroites.
+   différentes de l'édition française, et fenêtres trop étroites (Finances, Culture,
+   liste et réception des messages, didacticiels, objectifs, fenêtres des bâtiments) ; la
+   date de la courbe de population ne dépasse plus du cadre.
 
    Ne modifie que le Zeus.exe choisi. Une copie de l'original (Zeus.exe.bak) est faite à
    côté ; le bouton « Remettre l'exe d'origine » la remet en place.
 
-   Version 1.2 : les crochets des textes sont posés plus loin dans les fonctions du jeu,
-   dont les premiers octets restent ceux de l'original (utile aux outils qui reconnaissent
-   ces fonctions, comme Pericles). Un exe patché par la 1.1 reste valable et n'est pas
-   réécrit ; pour passer au nouveau format : « Remettre l'exe d'origine », puis patcher.
+   Version 1.2 : fenêtres des objectifs, des bâtiments et de la liste des messages
+   élargies, date de la courbe de population dans le cadre. Les crochets des textes sont
+   posés plus loin dans les fonctions du jeu, dont les premiers octets restent ceux de
+   l'original (utile aux outils qui reconnaissent ces fonctions, comme Pericles). Un exe
+   patché par la 1.1 se repatche directement et reçoit les nouvelles fenêtres, mais ses
+   crochets restent à l'ancienne place ; pour passer au nouveau format :
+   « Remettre l'exe d'origine », puis patcher.
 
 IMPORT : copie les fichiers de VOTRE jeu français officiel
    Bouton « Importer le jeu français... », puis choisissez le dossier de votre jeu
